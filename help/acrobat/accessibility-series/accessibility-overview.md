@@ -30,7 +30,7 @@ ht-degree: 0%
 
 # Introducción a las series de accesibilidad
 
-Obtenga más información sobre cómo crear archivos de PDF accesibles. Los Tutorials de la serie van desde lo básico del etiquetado hasta trabajar con formularios. Esta serie ya está disponible en [formato del curso](https://experienceleague.adobe.com/en/courses/acr-pdf-accessibility-essentials) en el Experience League.
+Obtenga más información sobre cómo crear archivos de PDF accesibles. Los Tutorials de la serie van desde lo básico del etiquetado hasta trabajar con formularios. Esta serie ya está disponible en [formato del curso](https://experienceleague.adobe.com/es/courses/acr-pdf-accessibility-essentials) en el Experience League.
 
 ## Novedades
 
