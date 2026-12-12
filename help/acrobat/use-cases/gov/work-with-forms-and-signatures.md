@@ -19,6 +19,6 @@ Todo el mundo en algún momento debe [rellenar formularios](https://www.adobe.co
 
 ## Sugerencia #4: Trabajar con formularios y firmas (7:03)
 
->[!VIDEO](https://video.tv.adobe.com/v/34512?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509608?captions=spa&quality=12&learn=on&hidetitle=true)
 
 [Vaya a Sugerencia #5: Escanear y editar en dispositivos móviles](scan-and-edit-on-mobile.md)

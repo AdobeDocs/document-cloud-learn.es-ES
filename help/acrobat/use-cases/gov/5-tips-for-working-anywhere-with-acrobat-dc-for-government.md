@@ -17,4 +17,4 @@ ht-degree: 0%
 
 Aprende cómo obtener y usar las herramientas en Acrobat y sus aplicaciones móviles complementarias para trabajar desde cualquier lugar.
 
->[!VIDEO](https://video.tv.adobe.com/v/34200?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509686?captions=spa&quality=12&learn=on&hidetitle=true)

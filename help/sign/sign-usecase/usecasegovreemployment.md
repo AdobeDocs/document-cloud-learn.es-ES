@@ -16,7 +16,7 @@ ht-degree: 0%
 
 Ayuda a los ciudadanos a obtener la ayuda que necesitan sin alinearse con los formularios de solicitud completamente digitales que pueden activarse en cuestión de días. Aprende a crear un formulario web en línea que se pueda completar **y** y firmar sin imprimir ni enviar nada por correo.
 
->[!VIDEO](https://video.tv.adobe.com/v/33809?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509551?captions=spa&quality=12&learn=on&hidetitle=true)
 
 Seleccione para descargar o abrir una receta paso a paso del PDF para la asistencia de reempleo.
 

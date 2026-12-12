@@ -20,6 +20,6 @@ Cree flujos de trabajo sencillos y sin esfuerzo para colaborar en documentos.
 
 ## Sugerencia #2: Colaborar en documentos (2:03)
 
->[!VIDEO](https://video.tv.adobe.com/v/34509?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509492?captions=spa&quality=12&learn=on&hidetitle=true)
 
 [Vaya a Sugerencia #3 - Proteger documentos digitales](protect-digital-documents.md)

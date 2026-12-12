@@ -30,7 +30,7 @@ ht-degree: 0%
 
 Utiliza las firmas electrónicas y las conferencias web de forma conjunta para reducir el tiempo que se tarda en solicitar y garantizar las garantías de los jueces.
 
->[!VIDEO](https://video.tv.adobe.com/v/33813?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509542?captions=spa&quality=12&learn=on&hidetitle=true)
 
 Seleccione para descargar o abrir una receta de PDF paso a paso para la solicitud de orden de registro remoto.
 

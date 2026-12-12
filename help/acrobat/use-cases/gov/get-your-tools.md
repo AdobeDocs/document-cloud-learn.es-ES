@@ -19,6 +19,6 @@ El primer paso para comenzar a trabajar desde cualquier lugar es obtener las her
 
 ## Sugerencia #1: obtenga sus herramientas (2:59)
 
->[!VIDEO](https://video.tv.adobe.com/v/34290?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509632?captions=spa&quality=12&learn=on&hidetitle=true)
 
 [Ir a Sugerencia #2: Colaborar en documentos](collaborate-on-documents.md)
