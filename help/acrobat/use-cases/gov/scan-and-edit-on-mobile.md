@@ -20,4 +20,4 @@ Aprenda a trabajar con las aplicaciones móviles de Adobe Scan y Acrobat Reader 
 
 ## Sugerencia #5: Analizar y editar en dispositivos móviles (1:43)
 
->[!VIDEO](https://video.tv.adobe.com/v/34511?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509487?captions=spa&quality=12&learn=on&hidetitle=true)

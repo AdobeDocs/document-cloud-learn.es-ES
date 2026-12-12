@@ -19,6 +19,6 @@ ht-degree: 10%
 
 ## Sugerencia #3: proteger documentos digitales (1:23)
 
->[!VIDEO](https://video.tv.adobe.com/v/34510?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509524?captions=spa&quality=12&learn=on&hidetitle=true)
 
 [Vaya a Sugerencia #4: Trabajar con formularios y firmas](work-with-forms-and-signatures.md)
